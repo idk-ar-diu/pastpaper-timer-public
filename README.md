@@ -4,7 +4,7 @@ A focused exam timer built with React and Vite for running past paper sessions q
 
 ## Demo
 
-[Live Demo](https://idk-ar-diu.github.io/pastpaper_timer/)
+[Live Demo](https://chaosq3q.github.io/pastpaper_timer/)
 
 ## Features
 
